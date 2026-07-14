@@ -1,0 +1,156 @@
+/*
+ * Sahayog theme tokens — the single source of truth for color, shadow and ring.
+ * Switched at runtime via [data-theme] on <html>. Components never hardcode hex;
+ * they consume these through the Tailwind mapping in index.css (@theme inline).
+ */
+
+:root,
+[data-theme='light'] {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --surface-3: #e8eef5;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+
+  --primary: #1f3864;
+  --primary-hover: #2a4a80;
+  --primary-soft: #ebf0f8;
+  --primary-fg: #ffffff;
+
+  --accent: #b08d2b;
+  --accent-hover: #977820;
+  --accent-soft: #f7f0da;
+  --accent-fg: #ffffff;
+
+  --text: #111827;
+  --muted: #6b7280;
+  --faint: #9ca3af;
+
+  --success: #2e7d32;
+  --success-soft: #e7f3e8;
+  --danger: #b3261e;
+  --danger-soft: #faeae9;
+  --warning: #b45309;
+  --warning-strong: #f59e0b;
+  --warning-soft: #fdf1dc;
+  --info: #1d4ed8;
+  --info-soft: #e8eefc;
+
+  --ring: #1f3864;
+  --overlay: rgb(15 23 42 / 0.45);
+
+  --shadow-xs: 0 1px 2px rgb(15 23 42 / 0.05);
+  --shadow-sm: 0 2px 8px -2px rgb(15 23 42 / 0.08);
+  --shadow-card: 0 8px 30px -12px rgb(15 23 42 / 0.16);
+  --shadow-lg: 0 20px 50px -16px rgb(15 23 42 / 0.22);
+  --shadow-glow: 0 0 0 1px rgb(31 56 100 / 0.06), 0 12px 40px -12px rgb(31 56 100 / 0.25);
+
+  --chart-1: #2f5596;
+  --chart-2: #b08d2b;
+  --chart-3: #46937c;
+  --chart-4: #7a6fbe;
+  --chart-5: #c17352;
+  --chart-6: #5e88c2;
+  --chart-grid: #eef1f5;
+}
+
+[data-theme='dark'] {
+  --bg: #0b1120;
+  --surface: #101a2e;
+  --surface-2: #172440;
+  --surface-3: #1e2e51;
+  --border: #223252;
+  --border-strong: #32436b;
+
+  --primary: #7fa3e0;
+  --primary-hover: #96b4e8;
+  --primary-soft: #1a2a4a;
+  --primary-fg: #0b1120;
+
+  --accent: #d4af54;
+  --accent-hover: #e0bf6e;
+  --accent-soft: #2b2310;
+  --accent-fg: #161102;
+
+  --text: #e7ecf5;
+  --muted: #93a3bd;
+  --faint: #5f7089;
+
+  --success: #66bb6c;
+  --success-soft: #122a18;
+  --danger: #e6685f;
+  --danger-soft: #331311;
+  --warning: #f0b04e;
+  --warning-strong: #f0b04e;
+  --warning-soft: #2d2109;
+  --info: #74a0f0;
+  --info-soft: #14213c;
+
+  --ring: #7fa3e0;
+  --overlay: rgb(2 6 16 / 0.65);
+
+  --shadow-xs: 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-sm: 0 2px 8px -2px rgb(0 0 0 / 0.35);
+  --shadow-card: 0 8px 30px -12px rgb(0 0 0 / 0.5);
+  --shadow-lg: 0 20px 50px -16px rgb(0 0 0 / 0.6);
+  --shadow-glow: 0 0 0 1px rgb(127 163 224 / 0.12), 0 12px 40px -12px rgb(0 0 0 / 0.55);
+
+  --chart-1: #7fa3e0;
+  --chart-2: #d4af54;
+  --chart-3: #6fc5ab;
+  --chart-4: #a79be0;
+  --chart-5: #de9271;
+  --chart-6: #93b5e6;
+  --chart-grid: #1c2a49;
+}
+
+[data-theme='hc'] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f2f2f2;
+  --surface-3: #e8e8e8;
+  --border: #111111;
+  --border-strong: #000000;
+
+  --primary: #102a56;
+  --primary-hover: #0a1d3d;
+  --primary-soft: #dde5f1;
+  --primary-fg: #ffffff;
+
+  --accent: #6b5411;
+  --accent-hover: #503e0b;
+  --accent-soft: #f0e8d2;
+  --accent-fg: #ffffff;
+
+  --text: #000000;
+  --muted: #2e2e2e;
+  --faint: #474747;
+
+  --success: #14501a;
+  --success-soft: #ddeedd;
+  --danger: #7f1811;
+  --danger-soft: #f6dedc;
+  --warning: #6b4a00;
+  --warning-strong: #6b4a00;
+  --warning-soft: #f4e9cf;
+  --info: #0b3ea8;
+  --info-soft: #dde6f8;
+
+  --ring: #0000ee;
+  --overlay: rgb(0 0 0 / 0.6);
+
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-card: none;
+  --shadow-lg: none;
+  --shadow-glow: none;
+
+  --chart-1: #102a56;
+  --chart-2: #6b5411;
+  --chart-3: #0e5d45;
+  --chart-4: #4b3e99;
+  --chart-5: #8b3a1c;
+  --chart-6: #275f9e;
+  --chart-grid: #cccccc;
+}
