@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   flexRender,
   getCoreRowModel,
@@ -104,7 +104,17 @@ export function DataTable({
     getPaginationRowModel: getPaginationRowModel(),
     globalFilterFn: 'includesString',
     enableRowSelection: enableSelection,
+    // Auto-reset schedules a state update during the first render pass when the
+    // query cache is warm (React 19 warns). We reset/clamp manually instead.
+    autoResetPageIndex: false,
   });
+
+  const pageCount = table.getPageCount();
+  useEffect(() => {
+    if (pagination.pageIndex > 0 && pagination.pageIndex >= pageCount) {
+      setPagination((p) => ({ ...p, pageIndex: Math.max(0, pageCount - 1) }));
+    }
+  }, [pageCount, pagination.pageIndex]);
 
   const selectedRows = table.getSelectedRowModel().rows;
   const filteredRows = table.getFilteredRowModel().rows;
@@ -143,7 +153,10 @@ export function DataTable({
             {searchable && (
               <SearchInput
                 value={globalFilter}
-                onChange={setGlobalFilter}
+                onChange={(value) => {
+                  setGlobalFilter(value);
+                  setPagination((p) => ({ ...p, pageIndex: 0 }));
+                }}
                 placeholder={searchPlaceholder}
                 className="w-full sm:w-64"
               />

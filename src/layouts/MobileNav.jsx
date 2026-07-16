@@ -3,7 +3,7 @@ import { LogOut } from 'lucide-react';
 import { cn } from '@/lib/cn';
 import { NAV_CONFIG, mobileNav } from '@/constants/nav';
 import { ROLE_LABELS } from '@/constants/permissions';
-import { PATHS, roleHome } from '@/constants/routes';
+import { PATHS } from '@/constants/routes';
 import { useAuth } from '@/hooks/useAuth';
 import { authService } from '@/services/authService';
 import { useUiStore } from '@/stores/uiStore';

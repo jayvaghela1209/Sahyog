@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx eslint *)",
+      "Bash(git add *)",
+      "Bash(git commit -qm 'Public marketing site, auth flows, shared in-app pages \\(notifications/messages/settings\\) *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(git -C /Users/mac-mini-002/Projects/sahyog status --porcelain)",
+      "Bash(npx vite *)",
+      "Bash(npx esbuild *)",
+      "Read(//Applications/Google Chrome.app/Contents/MacOS/**)",
+      "Read(//Applications/**)",
+      "Bash(npm i *)"
+    ]
+  }
+}
