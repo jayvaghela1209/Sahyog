@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Sahayog — Volunteering & CSR Compliance Platform (frontend)",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint ."
