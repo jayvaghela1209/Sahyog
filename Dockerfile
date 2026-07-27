@@ -1,5 +1,4 @@
-#----------Stage 1-----------
-FROM node:22 AS builder  
+FROM node:20-apline 
 
 WORKDIR /app
 
@@ -11,15 +10,4 @@ COPY . .
 
 EXPOSE 5173
 
-
-#-----------Stage 2-------------
-FROM node:22-slim
-
-WORKDIR /app
-
-COPY --from=builder /usr/local /usr/local
-
-COPY . .
-
 CMD ["npm", "run", "dev"]
-
